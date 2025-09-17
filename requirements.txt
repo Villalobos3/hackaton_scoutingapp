@@ -1,0 +1,5 @@
+# This file will contain the Python dependencies for the project.
+# We will add them as we go.
+pandas
+scikit-learn
+flask
